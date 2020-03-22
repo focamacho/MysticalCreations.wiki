@@ -17,6 +17,6 @@ Example for Cake Seeds:
 
 Result: https://imgur.com/a/nFFqKR7
 
-Obs: Mystical Creations don't add any recipes to the game, for that you'll need a mod like CraftTweaker.
+Obs: Mystical Creations doesn't add any recipes to the game, for that you'll need a mod like CraftTweaker.
 
 Need help? Join our discord https://discord.gg/4UrmczG
