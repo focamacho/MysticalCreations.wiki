@@ -5,7 +5,7 @@ Welcome to the MysticalCreations wiki!
 _1.14.4_:
 To create a new seed with Mystical Creations, you'll need to add your seed to the configuration file.
 - Syntax: "name;tier;type;crop_texture;essence_texture;color"
- - 'name' should be lower case with underscores for spaces.
+  - 'name' should be lower case with underscores for spaces.
 - 'tier' should be 1, 2, 3, 4, 5 or 6.
 - 'type' should be RESOURCE or MOB.
 - 'crop_texture' should be [DUST](https://github.com/BlakeBr0/MysticalAgriculture/blob/1.14/src/main/resources/assets/mysticalagriculture/textures/block/flower_dust.png), [INGOT](https://github.com/BlakeBr0/MysticalAgriculture/blob/1.14/src/main/resources/assets/mysticalagriculture/textures/block/flower_ingot.png), [FACE](https://github.com/BlakeBr0/MysticalAgriculture/blob/1.14/src/main/resources/assets/mysticalagriculture/textures/block/flower_face.png) or [ROCK](https://github.com/BlakeBr0/MysticalAgriculture/blob/1.14/src/main/resources/assets/mysticalagriculture/textures/block/flower_rock.png).
