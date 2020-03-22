@@ -14,7 +14,7 @@ To create a new seed with Mystical Creations, you'll need to add your seed to th
   - 'crux' can be any block, leave this as null if you don't want to use crux
 
 Example for Cake Seeds:
-`"cake;3;RESOURCE;INGOT;ROCK;45230E"`
+`"cake;3;RESOURCE;INGOT;ROCK;45230E;null"`
 
 Result: https://imgur.com/a/nFFqKR7
 
