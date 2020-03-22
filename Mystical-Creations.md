@@ -17,9 +17,6 @@ Example for Cake Seeds:
 
 Result: https://imgur.com/a/nFFqKR7
 
-Default config file:
-`[mysticalcreations]
-_comment = ["Check the wiki to learn how to create your seeds! https://github.com/Focamacho/MysticalCreations/wiki"]
-seeds = ["cake;3;RESOURCE;INGOT;ROCK;45230E", "example;5;MOB;FACE;FLAME;FF0324"]`
+Obs: Mystical Creations don't add any recipes to the game, for that you'll need a mod like CraftTweaker.
 
 Need help? Join our discord https://discord.gg/4UrmczG
